@@ -1,0 +1,32 @@
+2026-03-14 16:56:05 | INFO     | trading_bot.orders | MARKET_ORDER | symbol=BTCUSDT side=BUY quantity=0.001
+2026-03-14 16:56:05 | DEBUG    | trading_bot.client | REQUEST | method=POST endpoint=/fapi/v1/order headers={'X-MBX-APIKEY': '***REDACTED***'} params={'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'MARKET', 'quantity': 0.001, 'timestamp': 1773487565523}
+2026-03-14 16:56:06 | DEBUG    | trading_bot.client | RESPONSE | status=401 body={"code":-2015,"msg":"Invalid API-key, IP, or permissions for action"}
+2026-03-14 16:56:06 | ERROR    | trading_bot.client | BINANCE_API_ERROR | code=-2015 msg=Invalid API-key, IP, or permissions for action
+2026-03-14 16:58:50 | INFO     | trading_bot.orders | MARKET_ORDER | symbol=BTCUSDT side=BUY quantity=0.001
+2026-03-14 16:58:50 | DEBUG    | trading_bot.client | REQUEST | method=POST endpoint=/fapi/v1/order headers={'X-MBX-APIKEY': '***REDACTED***'} params={'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'MARKET', 'quantity': 0.001, 'timestamp': 1773487730675}
+2026-03-14 16:58:51 | DEBUG    | trading_bot.client | RESPONSE | status=401 body={"code":-2015,"msg":"Invalid API-key, IP, or permissions for action"}
+2026-03-14 16:58:51 | ERROR    | trading_bot.client | BINANCE_API_ERROR | code=-2015 msg=Invalid API-key, IP, or permissions for action
+2026-03-14 16:59:33 | INFO     | trading_bot.orders | MARKET_ORDER | symbol=BTCUSDT side=BUY quantity=0.001
+2026-03-14 16:59:33 | DEBUG    | trading_bot.client | REQUEST | method=POST endpoint=/fapi/v1/order headers={'X-MBX-APIKEY': '***REDACTED***'} params={'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'MARKET', 'quantity': 0.001, 'timestamp': 1773487773568}
+2026-03-14 16:59:34 | DEBUG    | trading_bot.client | RESPONSE | status=401 body={"code":-2015,"msg":"Invalid API-key, IP, or permissions for action"}
+2026-03-14 16:59:34 | ERROR    | trading_bot.client | BINANCE_API_ERROR | code=-2015 msg=Invalid API-key, IP, or permissions for action
+2026-03-14 17:28:24 | INFO     | trading_bot.orders | MARKET_ORDER | symbol=BTCUSDT side=BUY quantity=0.001
+2026-03-14 17:28:24 | DEBUG    | trading_bot.client | REQUEST | method=POST endpoint=/fapi/v1/order headers={'X-MBX-APIKEY': '***REDACTED***'} params={'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'MARKET', 'quantity': 0.001, 'timestamp': 1773489504094}
+2026-03-14 17:28:27 | DEBUG    | trading_bot.client | RESPONSE | status=401 body={"code":-2015,"msg":"Invalid API-key, IP, or permissions for action"}
+2026-03-14 17:28:27 | ERROR    | trading_bot.client | BINANCE_API_ERROR | code=-2015 msg=Invalid API-key, IP, or permissions for action
+2026-03-14 17:28:55 | INFO     | trading_bot.orders | LIMIT_ORDER | symbol=BTCUSDT side=BUY quantity=0.001 price=50000.0 tif=GTC
+2026-03-14 17:28:55 | DEBUG    | trading_bot.client | REQUEST | method=POST endpoint=/fapi/v1/order headers={'X-MBX-APIKEY': '***REDACTED***'} params={'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'LIMIT', 'quantity': 0.001, 'price': 50000.0, 'timeInForce': 'GTC', 'timestamp': 1773489535536}
+2026-03-14 17:28:56 | DEBUG    | trading_bot.client | RESPONSE | status=401 body={"code":-2015,"msg":"Invalid API-key, IP, or permissions for action"}
+2026-03-14 17:28:56 | ERROR    | trading_bot.client | BINANCE_API_ERROR | code=-2015 msg=Invalid API-key, IP, or permissions for action
+2026-03-14 17:29:06 | INFO     | trading_bot.orders | STOP_LIMIT_ORDER | symbol=BTCUSDT side=BUY quantity=0.001 price=64900.0 stop_price=65000.0 tif=GTC
+2026-03-14 17:29:06 | DEBUG    | trading_bot.client | REQUEST | method=POST endpoint=/fapi/v1/order headers={'X-MBX-APIKEY': '***REDACTED***'} params={'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'STOP', 'quantity': 0.001, 'price': 64900.0, 'stopPrice': 65000.0, 'timeInForce': 'GTC', 'timestamp': 1773489546753}
+2026-03-14 17:29:07 | DEBUG    | trading_bot.client | RESPONSE | status=401 body={"code":-2015,"msg":"Invalid API-key, IP, or permissions for action"}
+2026-03-14 17:29:07 | ERROR    | trading_bot.client | BINANCE_API_ERROR | code=-2015 msg=Invalid API-key, IP, or permissions for action
+2026-03-14 17:30:07 | INFO     | trading_bot.orders | MARKET_ORDER | symbol=BTCUSDT side=BUY quantity=0.001
+2026-03-14 17:30:07 | DEBUG    | trading_bot.client | REQUEST | method=POST endpoint=/fapi/v1/order headers={'X-MBX-APIKEY': '***REDACTED***'} params={'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'MARKET', 'quantity': 0.001, 'timestamp': 1773489607357}
+2026-03-14 17:30:08 | DEBUG    | trading_bot.client | RESPONSE | status=401 body={"code":-2015,"msg":"Invalid API-key, IP, or permissions for action"}
+2026-03-14 17:30:08 | ERROR    | trading_bot.client | BINANCE_API_ERROR | code=-2015 msg=Invalid API-key, IP, or permissions for action
+2026-03-14 17:30:09 | INFO     | trading_bot.orders | LIMIT_ORDER | symbol=BTCUSDT side=BUY quantity=0.001 price=50000.0 tif=GTC
+2026-03-14 17:30:09 | DEBUG    | trading_bot.client | REQUEST | method=POST endpoint=/fapi/v1/order headers={'X-MBX-APIKEY': '***REDACTED***'} params={'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'LIMIT', 'quantity': 0.001, 'price': 50000.0, 'timeInForce': 'GTC', 'timestamp': 1773489609111}
+2026-03-14 17:30:09 | DEBUG    | trading_bot.client | RESPONSE | status=401 body={"code":-2015,"msg":"Invalid API-key, IP, or permissions for action"}
+2026-03-14 17:30:09 | ERROR    | trading_bot.client | BINANCE_API_ERROR | code=-2015 msg=Invalid API-key, IP, or permissions for action
